@@ -10,4 +10,5 @@ Entonces pensamos en en desarrollar un software parametrizable que sirva para im
 
 [Descargar instalador](https://github.com/NestorBalich/ImageMixer/wiki/Instalador---Release)
 
+Por comentarios, resultado de las pruebas, detección de bug, propuestas de mejora o colaboraciones para mantener activo el proyecto envíanos[lrfuai@gmail.com](mailto:lrfuai@gmail.com) email a: 
 
