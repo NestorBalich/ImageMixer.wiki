@@ -1,4 +1,4 @@
-Welcome to the ImageMixer(IM) wiki!
+Bienvenido a la wiki de ImageMixer(IM)!
 
 IM es una herramienta para procesar y componer imágenes digitales de cualquier tipo, centrado en la sencillez y facilidad de uso. Es un software sin fines de lucro enmarcado en los proyectos de transferencia tecnológica a la comunidad que llevamos adelante desde el voluntariado del laboratorio de robótica física de la universidad abierta interamericana.
 
