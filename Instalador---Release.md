@@ -1,5 +1,6 @@
 # Versiones de ImageMixer 
-Inicio del proyecto 13 de Abril 2022
+Inicio del proyecto 13 de Abril 2022 
+Laboratorio de robótica física de la universidad abierta interamericana
 
 **Beta realease**
 
