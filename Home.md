@@ -8,4 +8,6 @@ Entonces pensamos en en desarrollar un software parametrizable que sirva para im
 
 ![image](https://user-images.githubusercontent.com/86200922/220660934-1adb73fb-52d1-4c74-a444-6ef83b2c4536.png)
 
+[Descargar instalador](https://github.com/NestorBalich/ImageMixer/wiki/Instalador---Release)
+
 
