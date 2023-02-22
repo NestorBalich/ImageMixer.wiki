@@ -1,12 +1,40 @@
 Versiones de ImageMixer 
 Inicio del proyecto 13 de Abril 2022
 
+**Beta realease**
 ImageMixer V 1.3.1 (21/2/2023)
-ImageMixer V 1.3.0 (20/2/2023)
-ImageMixer V 1.2.6 (19/2/2023)
-ImageMixer V 1.2.4 (19/2/2023)
-ImageMixer V 1.2.2 (16/2/2023)
-ImageMixer V 1.2.1 (14/2/2023)
-ImageMixer V 1.2.0 (13/2/2023)
-ImageMixer V 1.0.0 (14/2/2022)
+Agrega ficha de metadata para entrenamiento de inteligencia artificial
 
+ImageMixer V 1.3.0 (20/2/2023)
+Rediseño de interface principal
+Ocultar lista de imágenes
+Menú de ayuda contextual
+Toolbar de imagen y opción activada
+
+ImageMixer V 1.2.6 (19/2/2023)
+Borrado de pixel
+Optimiza velocidad en funciones de borrado
+
+ImageMixer V 1.2.4 (19/2/2023)
+Borrado de área por rectangular
+Borrado de lienzo
+
+ImageMixer V 1.2.2 (16/2/2023)
+Realzado automático de contraste
+Agrega de texto identificatorio en la imagen compuesta
+
+ImageMixer V 1.2.1 (14/2/2023)
+Selección de color de pixel
+Eliminación de fondo por rango de color
+
+ImageMixer V 1.2.0 (13/2/2023)
+Eliminación de fondo automática para imágenes ecualizadas
+
+**Pre beta**
+ImageMixer V 1.0.0 (14/2/2022)
+Selección de imágenes
+Mover imagen
+Control de rotación, tamaño y opacidad 
+Guardado de imagen compuesta
+Menú contextual
+Ocultar herramientas
