@@ -11,6 +11,7 @@ ImageMixer V 1.3.2 (23/2/2023)
 * Agrega opción de cambiar archivo de identificador de imágenes
 * Corrige posición del menú desplegable
 * Ajusta tamaño de imagen con otros proyectos
+* Agrega opciones de ver y ocultar lista de imágenes y herramientas en el menú desplegable
 
 ImageMixer V 1.3.1 (21/2/2023)
 * Agrega ficha de metadata para entrenamiento de inteligencia artificial
