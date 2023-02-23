@@ -5,10 +5,12 @@ Laboratorio de robótica física de la universidad abierta interamericana
 
 **Beta realease**
 
-ImageMixer V 1.3.2 (22/2/2023)
+ImageMixer V 1.3.2 (23/2/2023)
 [instalador imageMixer 1.3.2](https://github.com/NestorBalich/ImageMixer/blob/main/instalador_imageMixer1.3.2.rar)
-* Agrega tres botones del menú desplegable en la barra de herramientas (seleccionar color, borrar área circular, borrar área rectangular)
+* Agrega tres botones del menú desplegable en la barra de herramientas (seleccionar color, mover imagen, borrar área rectangular)
 * Agrega opción de cambiar archivo de identificador de imágenes
+* Corrige posición del menú desplegable
+* Ajusta tamaño de imagen con otros proyectos
 
 ImageMixer V 1.3.1 (21/2/2023)
 * Agrega ficha de metadata para entrenamiento de inteligencia artificial
