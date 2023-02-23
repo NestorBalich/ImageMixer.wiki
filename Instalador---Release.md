@@ -32,8 +32,7 @@ ImageMixer V 1.2.4 (19/2/2023)
 
 ImageMixer V 1.2.2 (17/2/2023)
 * Corrige bugs informados
-* Agrega tutorial 
-[Tutorial versión 1.2.3](https://github.com/NestorBalich/ImageMixer/blob/main/tutoriales/Tutoria%20imageMixer%201.2.3.mp4)
+* Agrega al repositorio [tutorial versión 1.2.3](https://github.com/NestorBalich/ImageMixer/blob/main/tutoriales/Tutoria%20imageMixer%201.2.3.mp4)
 
 ImageMixer V 1.2.2 (16/2/2023)
 * Realzado automático de contraste
