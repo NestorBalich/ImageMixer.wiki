@@ -3,10 +3,13 @@ Inicio del proyecto 13 de Abril 2022
 
 Laboratorio de robótica física de la universidad abierta interamericana
 
-**Beta realease**
+**stable realease**
+ImageMixer V 1.3.3 (24/2/2023)
+[instalador imageMixer 1.3.3](https://github.com/NestorBalich/ImageMixer/blob/main/instalador_imageMixer1.3.3.rar)
+* Agrega chequeo e información de nueva versión en github
 
+**Beta realease**
 ImageMixer V 1.3.2 (23/2/2023)
-[instalador imageMixer 1.3.2](https://github.com/NestorBalich/ImageMixer/blob/main/instalador_imageMixer1.3.2.rar)
 * Agrega tres botones del menú desplegable en la barra de herramientas (seleccionar color, mover imagen, borrar área rectangular)
 * Agrega opción de cambiar archivo de identificador de imágenes
 * Corrige posición del menú desplegable
