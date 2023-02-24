@@ -7,6 +7,7 @@ Laboratorio de robótica física de la universidad abierta interamericana
 ImageMixer V 1.3.3 (24/2/2023)
 [instalador imageMixer 1.3.3](https://github.com/NestorBalich/ImageMixer/blob/main/instalador_imageMixer1.3.3.rar)
 * Agrega chequeo e información de nueva versión en github
+* Modifica rotar 360 por rotar -180 a 180
 
 **Beta realease**
 ImageMixer V 1.3.2 (23/2/2023)
